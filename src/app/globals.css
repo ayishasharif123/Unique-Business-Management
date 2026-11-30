@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 160 20% 7%;
+    --foreground: 160 10% 95%;
+  }
+
+  body {
+    background-color: #101817;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101817;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2e28;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #19A974;
+}
+
+/* Glowing Accent Utilities */
+.ubm-glow-emerald {
+  box-shadow: 0 0 25px rgba(25, 169, 116, 0.25);
+}
+
+.ubm-glow-purple {
+  box-shadow: 0 0 25px rgba(91, 58, 112, 0.3);
+}
+
+.ubm-card-border {
+  border: 1px solid rgba(25, 169, 116, 0.15);
+  background: linear-gradient(135deg, rgba(23, 35, 31, 0.9) 0%, rgba(16, 24, 23, 0.95) 100%);
+}
+
+.ubm-glass-panel {
+  background: rgba(23, 35, 31, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
